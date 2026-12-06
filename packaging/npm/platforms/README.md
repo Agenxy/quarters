@@ -9,4 +9,4 @@ It contains the native Rust executable built from
 state; it is not a sandbox or security boundary. The macOS executables are
 unsigned and unnotarized in this alpha.
 
-GPL-3.0-or-later.
+AGPL-3.0-or-later.

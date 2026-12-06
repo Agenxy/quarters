@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 use super::pins::{Pin, Upstream, action_pins, crate_pins, marked_version, versions_after_word};
 use super::upstream::{node_lts_from_index, rust_from_channel};
 use super::{compare_versions, verdict};

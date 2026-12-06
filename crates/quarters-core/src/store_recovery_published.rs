@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Recovery of removals that the published alpha.1 and alpha.2 releases left
 //! in trash.
 

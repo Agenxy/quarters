@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Latest upstream releases, fetched with the host's `curl`.
 
 use super::pins::Upstream;

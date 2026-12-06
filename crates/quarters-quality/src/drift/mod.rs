@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Toolchain and dependency drift: a pinned version behind its upstream
 //! release fails, so gates never run on stale tools. It runs on a schedule,
 //! not in the gate, because an upstream release is not a defect in any one

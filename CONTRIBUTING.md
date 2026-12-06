@@ -38,9 +38,9 @@ directory survives. Core unit tests that create a runtime directory hold a
 
 ## Licensing of contributions
 
-Quarters is licensed under GPL-3.0-or-later, and Agenxy also offers it under a
+Quarters is licensed under AGPL-3.0-or-later, and Agenxy also offers it under a
 commercial licence (see `COMMERCIAL-LICENSING.md`). So that both remain
 possible, outside contributions need a signed contributor licence agreement or
 copyright assignment to Agenxy before they can be merged. Open an issue first
 to arrange it. New source files start with
-`// SPDX-License-Identifier: GPL-3.0-or-later`.
+`// SPDX-License-Identifier: AGPL-3.0-or-later`.

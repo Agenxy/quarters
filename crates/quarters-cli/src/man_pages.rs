@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Manual pages generated from the command-line definition. The committed
 //! pages under `man/` must equal what the current definition renders, so a
 //! manual page can never drift from `--help`. Run `make man` to regenerate.

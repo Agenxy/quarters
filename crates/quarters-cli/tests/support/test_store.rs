@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Temporary test directories that remove their Quarters spaces on drop.
 
 use serde_json::Value;

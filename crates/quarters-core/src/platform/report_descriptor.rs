@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Reopening an inherited `--report-fd` descriptor without taking raw-fd
 //! ownership; each platform validates what its descriptor may be.
 

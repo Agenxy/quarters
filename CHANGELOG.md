@@ -6,7 +6,7 @@ compatibility notes will be called out here.
 
 ## 0.1.0-alpha.4 (unreleased)
 
-- Relicense from Apache-2.0 to GPL-3.0-or-later from this release onward, with
+- Relicense from Apache-2.0 to AGPL-3.0-or-later from this release onward, with
   a commercial licence available from Agenxy. Releases through 0.1.0-alpha.2
   remain Apache-2.0.
 - Move rmcp to 3.8.0 and conform to MCP 2026-07-28 on it: a discover-only stdio

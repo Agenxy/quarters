@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Private-agent startup convergence regression tests.
 
 #![allow(clippy::expect_used)]

@@ -19,5 +19,5 @@ Quarters redirects user-owned state for native process trees. It does not change
 your UID, permissions or machine identity, and its baseline is not a sandbox or
 security boundary.
 
-GPL-3.0-or-later; a commercial licence is available from Agenxy. Source:
+AGPL-3.0-or-later; a commercial licence is available from Agenxy. Source:
 <https://github.com/Agenxy/quarters>

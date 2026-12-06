@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! MCP tools and resources over the Quarters core authority.
 
 use std::borrow::Cow;

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! Working directories validated once and entered by identity.
 
 use crate::{ErrorKind, QuartersError, Result};

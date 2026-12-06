@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: AGPL-3.0-or-later
 //! macOS `--report-fd` reopening through `/dev/fd`.
 
 use crate::platform::report_descriptor::{descriptor_flags, invalid_descriptor, validate_writable, writable_options};
