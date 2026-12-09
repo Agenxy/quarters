@@ -74,6 +74,7 @@ jobs:
           if-no-files-found: error
           name: npm-${{ matrix.package }}
           path: npm-dist/*.tgz
+          retention-days: 3
 
   launcher:
     name: Typed launcher package
@@ -113,6 +114,7 @@ jobs:
           if-no-files-found: error
           name: npm-launcher
           path: npm-dist/*.tgz
+          retention-days: 3
 
   install-smoke:
     name: Installed npm smoke (${{ matrix.package }})
