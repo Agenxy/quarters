@@ -72,6 +72,7 @@ jobs:
           if-no-files-found: error
           name: wheel-${{ matrix.target }}
           path: dist/*.whl
+          retention-days: 3
 
   source:
     name: Source distribution
@@ -94,6 +95,7 @@ jobs:
           if-no-files-found: error
           name: source-distribution
           path: dist/*.tar.gz
+          retention-days: 3
 
   publish:
     name: Publish to PyPI
